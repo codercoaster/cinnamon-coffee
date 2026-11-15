@@ -24,9 +24,9 @@ Este sitio es uno de nuestros proyectos. Si quieres algo parecido — o algo tot
 
 Respondemos en menos de un día hábil.
 
-![Contáctanos](https://raw.githubusercontent.com/codercoaster/codercoaster/main/assets/cta.svg)
+[![Contáctanos](https://raw.githubusercontent.com/codercoaster/codercoaster/main/assets/cta.svg)](mailto:us@codercoaster.com?subject=Vi%20cinnamon-coffee%20en%20GitHub)
 
-[![Sitio web](https://raw.githubusercontent.com/codercoaster/codercoaster/main/assets/web.svg)](https://codercoaster.com) [![LinkedIn](https://raw.githubusercontent.com/codercoaster/codercoaster/main/assets/linkedin.svg)](https://www.linkedin.com/company/codercoaster/) [![X](https://raw.githubusercontent.com/codercoaster/codercoaster/main/assets/x.svg)](https://x.com/codercoaster) [![Instagram](https://raw.githubusercontent.com/codercoaster/codercoaster/main/assets/instagram.svg)](https://www.instagram.com/coder.coaster/) ![Email](https://raw.githubusercontent.com/codercoaster/codercoaster/main/assets/email.svg)
+[![Sitio web](https://raw.githubusercontent.com/codercoaster/codercoaster/main/assets/web.svg)](https://codercoaster.com) [![LinkedIn](https://raw.githubusercontent.com/codercoaster/codercoaster/main/assets/linkedin.svg)](https://www.linkedin.com/company/codercoaster/) [![X](https://raw.githubusercontent.com/codercoaster/codercoaster/main/assets/x.svg)](https://x.com/codercoaster) [![Instagram](https://raw.githubusercontent.com/codercoaster/codercoaster/main/assets/instagram.svg)](https://www.instagram.com/coder.coaster/) [![Email](https://raw.githubusercontent.com/codercoaster/codercoaster/main/assets/email.svg)](mailto:us@codercoaster.com)
 
 ---
 
